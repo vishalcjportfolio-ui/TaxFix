@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.db
+
+# Synthetic generator outputs
+labels.jsonl
+_synth_*.db
